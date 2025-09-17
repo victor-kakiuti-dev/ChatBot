@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Chat Bot</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        form {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 1rem;
+        }
+        input[type="text"] {
+            flex: 1;
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        button {
+            padding: 0.5rem 1.2rem;
+            background: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+    <form action="{{ url_for('home')}}" method="post">
+        <input type="text" name="mensagem" placeholder="Digite sua mensagem" required>
+        <button type="submit">Enviar</button>
+    </form>
+    <br>
+    {% if response == 0 %}
+        <p>Desculpe pelo transtorno. Iremos te repassar para a área de SAC para resolver seu problema.</p>
+    {% endif %}
+    {% if response == 1 %}
+        <p>Estou detectando intenção de pedido. Vou te passar o cardápio.</p>
+    {% endif %}
+    {% if response == 2 %}
+        <p>Ficamos felizes em te atender! Volte sempre!</p>
+    {% endif %}
+    {% if response == 3 %}
+        <p>Olá, seja bem vindo a pizzaria La Flatelli. Como posso ajudar?</p>
+    {% endif %}
+</body>
+</html>
