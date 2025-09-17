@@ -33,8 +33,8 @@ O objetivo principal foi criar um modelo de **classificação de intenções** a
 
 ### 1. Clone o repositório
 
-git clone https://github.com/seu-usuario/seu-repo.git
-cd seu-repo
+git clone https://github.com/victor-kakiuti-dev/ChatBot/
+cd repositório
 
 
 ### 2. Crie o ambiente virtual e instale as dependências
