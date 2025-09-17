@@ -34,12 +34,16 @@ O objetivo principal foi criar um modelo de **classificação de intenções** a
 ### 1. Clone o repositório
 
 git clone https://github.com/victor-kakiuti-dev/ChatBot/
+
 cd repositório
 
 
 ### 2. Crie o ambiente virtual e instale as dependências
+
 python -m venv venv
+
 source venv/bin/activate  # Linux/Mac
+
 venv\Scripts\activate     # Windows
 
 pip install -r requirements.txt
